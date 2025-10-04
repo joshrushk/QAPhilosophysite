@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philosophy Q&A: Perdurantism, Modal Realism & Epistemology</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-brain"></i> Philosophy Q&A</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#perdurantism" class="nav-link">Perdurantism</a></li>
+                <li><a href="#modal-realism" class="nav-link">Modal Realism</a></li>
+                <li><a href="#epistemology" class="nav-link">Epistemology</a></li>
+                <li><a href="#search" class="nav-link">Search</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Explore Deep Philosophical Questions</h2>
+                <p>Dive into perdurantism, Takashi Yagisawa extended modal realism, and epistemology with our comprehensive Q&A platform.</p>
+                <div class="search-box">
+                    <input type="text" id="global-search" placeholder="Search questions and answers...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Perdurantism Section -->
+        <section id="perdurantism" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-clock"></i> Perdurantism</h2>
+                <p>Understanding persistence through time and space</p>
+            </div>
+            <div class="qa-container" id="perdurantism-qa">
+                <!-- Q&A items will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Modal Realism Section -->
+        <section id="modal-realism" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-globe"></i> Takashi Yagisawa Extended Modal Realism</h2>
+                <p>Exploring possible worlds and modal metaphysics</p>
+            </div>
+            <div class="qa-container" id="modal-realism-qa">
+                <!-- Q&A items will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Epistemology Section -->
+        <section id="epistemology" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-lightbulb"></i> Epistemology & Infallibilism</h2>
+                <p>Knowledge, justification, and the nature of certainty</p>
+            </div>
+            <div class="qa-container" id="epistemology-qa">
+                <!-- Q&A items will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Search Results Section -->
+        <section id="search-results" class="content-section" style="display: none;">
+            <div class="section-header">
+                <h2><i class="fas fa-search"></i> Search Results</h2>
+                <p id="search-results-count"></p>
+            </div>
+            <div class="qa-container" id="search-results-qa">
+                <!-- Search results will be populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Philosophy Q&A. Exploring the depths of philosophical inquiry.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#resources">Resources</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

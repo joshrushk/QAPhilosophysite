@@ -1,0 +1,7 @@
+﻿# Ignore everything except our project files
+*
+!.gitignore
+!index.html
+!styles.css
+!script.js
+!README.md
